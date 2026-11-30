@@ -1283,11 +1283,11 @@
   "re-hunter-350": {
     "slug": "re-hunter-350",
     "src": "/images/models/re-hunter-350.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Ariel_Red_Hunter_350_1945_(39604171772).jpg",
-    "author": "RL GNZLZ from Chile",
-    "license": "CC BY-SA 2.0",
-    "title": "Ariel Red Hunter 350 1945 (39604171772).jpg",
-    "srcFile": "/images/models/re-hunter-350.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Classic_350_(2017_Model_Year).jpg",
+    "author": "Samihasib",
+    "license": "CC BY-SA 4.0",
+    "title": "Royal Enfield Classic 350 (2017 Model Year).jpg",
+    "srcFile": "/images/models/re-classic-350.jpg"
   },
   "guzzi-griso": {
     "slug": "guzzi-griso",
@@ -1959,10 +1959,10 @@
   "ural-ranger": {
     "slug": "ural-ranger",
     "src": "/images/models/ural-ranger.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Roaring_Ranger_Museum%2C_Ranger%2C_TX_IMG_6448.JPG",
-    "author": "Billy Hathorn",
-    "license": "CC BY-SA 3.0",
-    "title": "Roaring Ranger Museum, Ranger, TX IMG 6448.JPG"
+    "page": "https://commons.wikimedia.org/wiki/File:Ural_Gear-Up_motorcycle_(14384585886).jpg",
+    "author": "dave_7 from Lethbridge, Canada",
+    "license": "CC BY 2.0",
+    "title": "Ural Gear-Up motorcycle (14384585886).jpg"
   },
   "hyosung-gt650r": {
     "slug": "hyosung-gt650r",
