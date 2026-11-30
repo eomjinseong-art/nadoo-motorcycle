@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-bg: #f4efe6;
+  --color-card: #fbf7f1;
+  --color-ink: #1c1612;
+  --color-muted: #6d6258;
+  --color-copper: #b4532a;
+  --color-copper-deep: #8a3d1d;
+  --color-line: #e3d6c6;
+  --color-stone: #efe6d8;
+  --color-asphalt: #2a241f;
+  --font-sans: var(--font-noto-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-noto-serif), ui-serif, Georgia, serif;
+}
+
+html {
+  background: #f4efe6;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f4efe6;
+  color: #1c1612;
+}
+
+a {
+  text-underline-offset: 3px;
+}
+
+:focus-visible {
+  outline: 2px solid #b4532a;
+  outline-offset: 2px;
+}
+
+.prose-site p {
+  line-height: 1.85;
+}
+
+.dentil {
+  height: 8px;
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent 0 8px,
+    rgba(180, 83, 42, 0.45) 8px 12px,
+    transparent 12px 16px
+  );
+  border-top: 2px solid rgba(180, 83, 42, 0.55);
+  border-bottom: 2px solid rgba(180, 83, 42, 0.55);
+}
