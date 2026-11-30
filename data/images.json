@@ -1,0 +1,878 @@
+{
+  "harley-fat-boy": {
+    "slug": "harley-fat-boy",
+    "src": "/images/models/harley-fat-boy.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Salon_de_la_moto_2011_-_Harley_Davidson_-_Fat_Boy_-_001.jpg",
+    "author": "Thesupermat",
+    "license": "CC BY-SA 3.0",
+    "title": "Paris - Salon de la moto 2011 - Harley Davidson - Fat Boy - 001.jpg",
+    "srcFile": "/images/models/harley-fat-boy.jpg"
+  },
+  "harley-street-bob": {
+    "slug": "harley-street-bob",
+    "src": "/images/models/harley-street-bob.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Street_Bob_2007.jpg",
+    "author": "GunnerVV",
+    "license": "CC BY 2.0",
+    "title": "Harley-Davidson Street Bob 2007.jpg",
+    "srcFile": "/images/models/harley-street-bob.jpg"
+  },
+  "harley-road-king": {
+    "slug": "harley-road-king",
+    "src": "/images/models/harley-road-king.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Road_King_(1).jpg",
+    "author": "Cjp24",
+    "license": "CC BY-SA 4.0",
+    "title": "Harley-Davidson Road King (1).jpg",
+    "srcFile": "/images/models/harley-road-king.jpg"
+  },
+  "harley-street-glide": {
+    "slug": "harley-street-glide",
+    "src": "/images/models/harley-street-glide.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2019_Harley_Davidson_Street_Glide_CVO.jpg",
+    "author": "User:Lightburst",
+    "license": "CC BY-SA 4.0",
+    "title": "2019 Harley Davidson Street Glide CVO.jpg"
+  },
+  "harley-pan-america": {
+    "slug": "harley-pan-america",
+    "src": "/images/models/harley-pan-america.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Pan_America_(2023).jpg",
+    "author": "Olinone",
+    "license": "CC BY-SA 4.0",
+    "title": "Harley-Davidson Pan America (2023).jpg",
+    "srcFile": "/images/models/harley-pan-america.jpg"
+  },
+  "indian-scout": {
+    "slug": "indian-scout",
+    "src": "/images/models/indian-scout.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Indian_Scout_(20938880732).jpg",
+    "author": "Bob Adams from Amanzimtoti, South Africa",
+    "license": "CC BY-SA 2.0",
+    "title": "Indian Scout (20938880732).jpg"
+  },
+  "indian-chief": {
+    "slug": "indian-chief",
+    "src": "/images/models/indian-chief.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Indian_Chief_Dark_Horse_(1).jpg",
+    "author": "Cjp24",
+    "license": "CC BY-SA 4.0",
+    "title": "Indian Chief Dark Horse (1).jpg"
+  },
+  "indian-pursuit": {
+    "slug": "indian-pursuit",
+    "src": "/images/models/indian-pursuit.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:D%C3%B3zsastrasse%2C_H-D_120_Fest%2C_Indian_Pursuit%2C_2023_Istv%C3%A1nmez%C5%91.jpg",
+    "author": "Globetrotter19",
+    "license": "CC BY-SA 3.0",
+    "title": "Dózsastrasse, H-D 120 Fest, Indian Pursuit, 2023 Istvánmező.jpg",
+    "srcFile": "/images/models/indian-pursuit.jpg"
+  },
+  "indian-ftr": {
+    "slug": "indian-ftr",
+    "src": "/images/models/indian-ftr.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Indian_FTR_1200_-_special.jpg",
+    "author": "Decio \"desmodex\"",
+    "license": "CC BY-SA 2.0",
+    "title": "Indian FTR 1200 - special.jpg"
+  },
+  "triumph-bonneville-t120": {
+    "slug": "triumph-bonneville-t120",
+    "src": "/images/models/triumph-bonneville-t120.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2017_Bonneville_T120_CSNDCC1.jpg",
+    "author": "AmenMoto",
+    "license": "CC BY-SA 4.0",
+    "title": "2017 Bonneville T120 CSNDCC1.jpg"
+  },
+  "triumph-bonneville-t100": {
+    "slug": "triumph-bonneville-t100",
+    "src": "/images/models/triumph-bonneville-t100.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_ronsaunders47_-_TRIUMPH_BONNEVILLE_._T_100._(1).jpg",
+    "author": "Ronald Saunders from Warrington, UK",
+    "license": "CC BY-SA 2.0",
+    "title": "Flickr - ronsaunders47 - TRIUMPH BONNEVILLE . T 100. (1).jpg",
+    "srcFile": "/images/models/triumph-bonneville-t100.jpg"
+  },
+  "triumph-street-triple": {
+    "slug": "triumph-street-triple",
+    "src": "/images/models/triumph-street-triple.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:TRIUMPH_STREET_TRIPLE_765_MOTO2_EDITION_at_50th_Tokyo_Motorcycle_Show_(2023).jpg",
+    "author": "Ohgud.kibn7ewyu2",
+    "license": "CC BY-SA 4.0",
+    "title": "TRIUMPH STREET TRIPLE 765 MOTO2 EDITION at 50th Tokyo Motorcycle Show (2023).jpg",
+    "srcFile": "/images/models/triumph-street-triple.jpg"
+  },
+  "triumph-speed-triple": {
+    "slug": "triumph-speed-triple",
+    "src": "/images/models/triumph-speed-triple.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Triumph_Speed_Triple_2008.jpg",
+    "author": "Carlo De Mattia from Italy",
+    "license": "CC BY 2.0",
+    "title": "Triumph Speed Triple 2008.jpg",
+    "srcFile": "/images/models/triumph-speed-triple.jpg"
+  },
+  "triumph-tr6": {
+    "slug": "triumph-tr6",
+    "src": "/images/models/triumph-tr6.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Triumph_TR6_Trophy_650cc_(1959)_-_15278616174.jpg",
+    "author": "SG2012",
+    "license": "CC BY 2.0",
+    "title": "Triumph TR6 Trophy 650cc (1959) - 15278616174.jpg",
+    "srcFile": "/images/models/triumph-tr6.jpg"
+  },
+  "ducati-monster": {
+    "slug": "ducati-monster",
+    "src": "/images/models/ducati-monster.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Monster_696.JPG",
+    "author": "Kaczorjunior",
+    "license": "CC BY-SA 3.0",
+    "title": "Monster 696.JPG",
+    "srcFile": "/images/models/ducati-monster.jpg"
+  },
+  "ducati-panigale-v4": {
+    "slug": "ducati-panigale-v4",
+    "src": "/images/models/ducati-panigale-v4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Panigale_V4_(255160039).jpeg",
+    "author": "Alessio Moscetti",
+    "license": "CC0",
+    "title": "Panigale V4 (255160039).jpeg",
+    "srcFile": "/images/models/ducati-panigale-v4.jpg"
+  },
+  "ducati-diavel": {
+    "slug": "ducati-diavel",
+    "src": "/images/models/ducati-diavel.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ducati_Diavel_2.jpg",
+    "author": "desmodex",
+    "license": "CC BY 2.0",
+    "title": "Ducati Diavel 2.jpg",
+    "srcFile": "/images/models/ducati-diavel.jpg"
+  },
+  "ducati-hypermotard": {
+    "slug": "ducati-hypermotard",
+    "src": "/images/models/ducati-hypermotard.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2010_Ducati_Hypermotard_796_at_the_2009_Seattle_International_Motorcycle_Show_1.jpg",
+    "author": "Dbratland",
+    "license": "CC BY 3.0",
+    "title": "2010 Ducati Hypermotard 796 at the 2009 Seattle International Motorcycle Show 1.jpg",
+    "srcFile": "/images/models/ducati-hypermotard.jpg"
+  },
+  "ducati-996": {
+    "slug": "ducati-996",
+    "src": "/images/models/ducati-996.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ducati_996_2000.jpg",
+    "author": "StealthFX at German Wikipedia",
+    "license": "Public domain",
+    "title": "Ducati 996 2000.jpg",
+    "srcFile": "/images/models/ducati-996.jpg"
+  },
+  "honda-cb650r": {
+    "slug": "honda-cb650r",
+    "src": "/images/models/honda-cb650r.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2019_Honda_CB650R_(20190428).jpg",
+    "author": "オーバードライブ83",
+    "license": "CC BY-SA 4.0",
+    "title": "2019 Honda CB650R (20190428).jpg",
+    "srcFile": "/images/models/honda-cb650r.jpg"
+  },
+  "honda-africa-twin": {
+    "slug": "honda-africa-twin",
+    "src": "/images/models/honda-africa-twin.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Honda_Africa_Twin_2025.jpg",
+    "author": "AVMOTO",
+    "license": "CC BY-SA 4.0",
+    "title": "Honda Africa Twin 2025.jpg",
+    "srcFile": "/images/models/honda-africa-twin.jpg"
+  },
+  "honda-rebel-1100": {
+    "slug": "honda-rebel-1100",
+    "src": "/images/models/honda-rebel-1100.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Honda_Rebel_1100_2026.jpg",
+    "author": "MotorideSA",
+    "license": "CC BY-SA 4.0",
+    "title": "Honda Rebel 1100 2026.jpg",
+    "srcFile": "/images/models/honda-rebel-1100.jpg"
+  },
+  "honda-super-cub": {
+    "slug": "honda-super-cub",
+    "src": "/images/models/honda-super-cub.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2019_(93)_-_Honda_Super_Cub_C125_(2BJ-JA48).jpg",
+    "author": "Tokumeigakarinoaoshima",
+    "license": "CC BY-SA 4.0",
+    "title": "Osaka Auto Messe 2019 (93) - Honda Super Cub C125 (2BJ-JA48).jpg",
+    "srcFile": "/images/models/honda-super-cub.jpg"
+  },
+  "yamaha-mt-07": {
+    "slug": "yamaha-mt-07",
+    "src": "/images/models/yamaha-mt-07.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yamaha_MT-07_(10759969156).jpg",
+    "author": "Decio \"desmodex\"",
+    "license": "CC BY-SA 2.0",
+    "title": "Yamaha MT-07 (10759969156).jpg",
+    "srcFile": "/images/models/yamaha-mt-07.jpg"
+  },
+  "yamaha-mt-09": {
+    "slug": "yamaha-mt-09",
+    "src": "/images/models/yamaha-mt-09.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yamaha_MT-09_2014.jpg",
+    "author": "TheMalsa",
+    "license": "CC BY-SA 3.0",
+    "title": "Yamaha MT-09 2014.jpg",
+    "srcFile": "/images/models/yamaha-mt-09.jpg"
+  },
+  "yamaha-r1": {
+    "slug": "yamaha-r1",
+    "src": "/images/models/yamaha-r1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yamaha_YZF-R1_2006.jpg",
+    "author": "StealthFX",
+    "license": "Public domain",
+    "title": "Yamaha YZF-R1 2006.jpg",
+    "srcFile": "/images/models/yamaha-r1.jpg"
+  },
+  "yamaha-r7": {
+    "slug": "yamaha-r7",
+    "src": "/images/models/yamaha-r7.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yamaha_YZF-R7_2026.jpg",
+    "author": "MotorideSA",
+    "license": "CC BY-SA 4.0",
+    "title": "Yamaha YZF-R7 2026.jpg",
+    "srcFile": "/images/models/yamaha-r7.jpg"
+  },
+  "yamaha-tenere-700": {
+    "slug": "yamaha-tenere-700",
+    "src": "/images/models/yamaha-tenere-700.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yamaha_T%C3%A9n%C3%A9r%C3%A9_700_2025.jpg",
+    "author": "AVMOTO",
+    "license": "CC BY-SA 4.0",
+    "title": "Yamaha Ténéré 700 2025.jpg",
+    "srcFile": "/images/models/yamaha-tenere-700.jpg"
+  },
+  "yamaha-xsr900": {
+    "slug": "yamaha-xsr900",
+    "src": "/images/models/yamaha-xsr900.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XSR_900_2018.jpg",
+    "author": "AlbertoSossella",
+    "license": "CC BY-SA 4.0",
+    "title": "Yamaha XSR 900 2018.jpg",
+    "srcFile": "/images/models/yamaha-xsr900.jpg"
+  },
+  "yamaha-tracer-9": {
+    "slug": "yamaha-tracer-9",
+    "src": "/images/models/yamaha-tracer-9.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yamaha_Tracer_9_GT%2B_2025.jpg",
+    "author": "AVMOTO",
+    "license": "CC BY-SA 4.0",
+    "title": "Yamaha Tracer 9 GT+ 2025.jpg",
+    "srcFile": "/images/models/yamaha-tracer-9.jpg"
+  },
+  "yamaha-vmax": {
+    "slug": "yamaha-vmax",
+    "src": "/images/models/yamaha-vmax.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:YAMAHA_VMAX_2010-1_Yamaha_Communication_Plaza.jpg",
+    "author": "PekePON",
+    "license": "CC BY-SA 3.0",
+    "title": "YAMAHA VMAX 2010-1 Yamaha Communication Plaza.jpg",
+    "srcFile": "/images/models/yamaha-vmax.jpg"
+  },
+  "suzuki-hayabusa": {
+    "slug": "suzuki-hayabusa",
+    "src": "/images/models/suzuki-hayabusa.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SUZUKI_Hayabusa_2007TMS.jpg",
+    "author": "PekePON",
+    "license": "CC BY-SA 3.0",
+    "title": "SUZUKI Hayabusa 2007TMS.jpg",
+    "srcFile": "/images/models/suzuki-hayabusa.jpg"
+  },
+  "suzuki-gsxr1000": {
+    "slug": "suzuki-gsxr1000",
+    "src": "/images/models/suzuki-gsxr1000.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-R1000_2005TMS.jpg",
+    "author": "UE-PON2600 at Japanese Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "title": "Suzuki GSX-R1000 2005TMS.jpg",
+    "srcFile": "/images/models/suzuki-gsxr1000.jpg"
+  },
+  "suzuki-gsxs1000": {
+    "slug": "suzuki-gsxs1000",
+    "src": "/images/models/suzuki-gsxs1000.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2015_Suzuki_GSX-S1000_(20150610).jpg",
+    "author": "オーバードライブ83",
+    "license": "CC BY-SA 4.0",
+    "title": "2015 Suzuki GSX-S1000 (20150610).jpg",
+    "srcFile": "/images/models/suzuki-gsxs1000.jpg"
+  },
+  "suzuki-katana": {
+    "slug": "suzuki-katana",
+    "src": "/images/models/suzuki-katana.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:GSX400S_KATANA.jpg",
+    "author": "DAISUKE again",
+    "license": "CC BY-SA 4.0",
+    "title": "GSX400S KATANA.jpg"
+  },
+  "kawasaki-zx10r": {
+    "slug": "kawasaki-zx10r",
+    "src": "/images/models/kawasaki-zx10r.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_ZX-10R_2006.jpg",
+    "author": "PekePON",
+    "license": "CC BY-SA 3.0",
+    "title": "Kawasaki Ninja ZX-10R 2006.jpg",
+    "srcFile": "/images/models/kawasaki-zx10r.jpg"
+  },
+  "kawasaki-h2": {
+    "slug": "kawasaki-h2",
+    "src": "/images/models/kawasaki-h2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_H2_2027.jpg",
+    "author": "802xr",
+    "license": "CC BY 4.0",
+    "title": "Kawasaki Ninja H2 2027.jpg",
+    "srcFile": "/images/models/kawasaki-h2.jpg"
+  },
+  "kawasaki-z900": {
+    "slug": "kawasaki-z900",
+    "src": "/images/models/kawasaki-z900.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Z900_-_Mondial_de_l'Automobile_de_Paris_2018_-_001.jpg",
+    "author": "Thesupermat",
+    "license": "CC BY-SA 4.0",
+    "title": "Kawasaki Z900 - Mondial de l'Automobile de Paris 2018 - 001.jpg"
+  },
+  "kawasaki-versys-650": {
+    "slug": "kawasaki-versys-650",
+    "src": "/images/models/kawasaki-versys-650.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Versys_650_2025.jpg",
+    "author": "AVMOTO",
+    "license": "CC BY-SA 4.0",
+    "title": "Kawasaki Versys 650 2025.jpg",
+    "srcFile": "/images/models/kawasaki-versys-650.jpg"
+  },
+  "kawasaki-w800": {
+    "slug": "kawasaki-w800",
+    "src": "/images/models/kawasaki-w800.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_W800_(1).jpg",
+    "author": "Cjp24",
+    "license": "CC BY-SA 4.0",
+    "title": "Kawasaki W800 (1).jpg",
+    "srcFile": "/images/models/kawasaki-w800.jpg"
+  },
+  "kawasaki-vulcan-s": {
+    "slug": "kawasaki-vulcan-s",
+    "src": "/images/models/kawasaki-vulcan-s.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:KawasakiVulcanS2020.jpg",
+    "author": "Wikithulhu",
+    "license": "CC BY-SA 4.0",
+    "title": "KawasakiVulcanS2020.jpg",
+    "srcFile": "/images/models/kawasaki-vulcan-s.jpg"
+  },
+  "bmw-s1000rr": {
+    "slug": "bmw-s1000rr",
+    "src": "/images/models/bmw-s1000rr.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:BMW_S_1000_RR_2011_(11792172294).jpg",
+    "author": "order_242 from Chile",
+    "license": "CC BY-SA 2.0",
+    "title": "BMW S 1000 RR 2011 (11792172294).jpg",
+    "srcFile": "/images/models/bmw-s1000rr.jpg"
+  },
+  "bmw-r-ninet": {
+    "slug": "bmw-r-ninet",
+    "src": "/images/models/bmw-r-ninet.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:BMW_motorcycle_R-_nineT-5_-_July_2023_-_Sarah_Stierch.jpg",
+    "author": "Missvain",
+    "license": "CC BY 4.0",
+    "title": "BMW motorcycle R- nineT-5 - July 2023 - Sarah Stierch.jpg",
+    "srcFile": "/images/models/bmw-r-ninet.jpg"
+  },
+  "bmw-f900r": {
+    "slug": "bmw-f900r",
+    "src": "/images/models/bmw-f900r.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:BMW_F900R_(3).jpg",
+    "author": "Wiki LIC",
+    "license": "CC BY-SA 4.0",
+    "title": "BMW F900R (3).jpg",
+    "srcFile": "/images/models/bmw-f900r.jpg"
+  },
+  "bmw-r18": {
+    "slug": "bmw-r18",
+    "src": "/images/models/bmw-r18.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:BMW_R18_(1).jpg",
+    "author": "Cjp24",
+    "license": "CC BY-SA 4.0",
+    "title": "BMW R18 (1).jpg",
+    "srcFile": "/images/models/bmw-r18.jpg"
+  },
+  "bmw-r1200c": {
+    "slug": "bmw-r1200c",
+    "src": "/images/models/bmw-r1200c.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:BMW_R1200C_1998_Barber.jpg",
+    "author": "Silosarg",
+    "license": "CC BY-SA 3.0",
+    "title": "BMW R1200C 1998 Barber.jpg",
+    "srcFile": "/images/models/bmw-r1200c.jpg"
+  },
+  "ktm-390-duke": {
+    "slug": "ktm-390-duke",
+    "src": "/images/models/ktm-390-duke.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:KTM_390_Duke_2017.jpg",
+    "author": "Slink21",
+    "license": "CC BY-SA 4.0",
+    "title": "KTM 390 Duke 2017.jpg",
+    "srcFile": "/images/models/ktm-390-duke.jpg"
+  },
+  "re-classic-350": {
+    "slug": "re-classic-350",
+    "src": "/images/models/re-classic-350.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Classic_350_(2017_Model_Year).jpg",
+    "author": "Samihasib",
+    "license": "CC BY-SA 4.0",
+    "title": "Royal Enfield Classic 350 (2017 Model Year).jpg",
+    "srcFile": "/images/models/re-classic-350.jpg"
+  },
+  "re-continental-gt": {
+    "slug": "re-continental-gt",
+    "src": "/images/models/re-continental-gt.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Continental_GT_650_(1).jpg",
+    "author": "Cjp24",
+    "license": "CC BY-SA 4.0",
+    "title": "Royal Enfield Continental GT 650 (1).jpg",
+    "srcFile": "/images/models/re-continental-gt.jpg"
+  },
+  "re-super-meteor": {
+    "slug": "re-super-meteor",
+    "src": "/images/models/re-super-meteor.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Super_Meteor_650_(1).jpg",
+    "author": "Cjp24",
+    "license": "CC BY-SA 4.0",
+    "title": "Royal Enfield Super Meteor 650 (1).jpg",
+    "srcFile": "/images/models/re-super-meteor.jpg"
+  },
+  "guzzi-v85": {
+    "slug": "guzzi-v85",
+    "src": "/images/models/guzzi-v85.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_V85_TT%2C_2020_(4).jpg",
+    "author": "Cjp24",
+    "license": "CC BY-SA 4.0",
+    "title": "Moto Guzzi V85 TT, 2020 (4).jpg",
+    "srcFile": "/images/models/guzzi-v85.jpg"
+  },
+  "guzzi-v100": {
+    "slug": "guzzi-v100",
+    "src": "/images/models/guzzi-v100.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_V100_Mandello_(2).png",
+    "author": "GIM - Giri in Moto",
+    "license": "CC BY 3.0",
+    "title": "Moto Guzzi V100 Mandello (2).png",
+    "srcFile": "/images/models/guzzi-v100.png"
+  },
+  "guzzi-stelvio": {
+    "slug": "guzzi-stelvio",
+    "src": "/images/models/guzzi-stelvio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_Stelvio_1200.jpg",
+    "author": "Geoff",
+    "license": "CC BY-SA 2.0",
+    "title": "Moto Guzzi Stelvio 1200.jpg",
+    "srcFile": "/images/models/guzzi-stelvio.jpg"
+  },
+  "guzzi-v9": {
+    "slug": "guzzi-v9",
+    "src": "/images/models/guzzi-v9.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_V9_Roamer_2022.jpg",
+    "author": "CheminduCret",
+    "license": "CC BY-SA 4.0",
+    "title": "Moto Guzzi V9 Roamer 2022.jpg",
+    "srcFile": "/images/models/guzzi-v9.jpg"
+  },
+  "guzzi-california": {
+    "slug": "guzzi-california",
+    "src": "/images/models/guzzi-california.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_California_1400.jpg",
+    "author": "dito",
+    "license": "CC BY-SA 3.0",
+    "title": "Moto Guzzi California 1400.jpg",
+    "srcFile": "/images/models/guzzi-california.jpg"
+  },
+  "mv-f3": {
+    "slug": "mv-f3",
+    "src": "/images/models/mv-f3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MV_Agusta_-_F3_800_Special_Edition_%22Ago%22_(10759967754).jpg",
+    "author": "Decio \"desmodex\"",
+    "license": "CC BY-SA 2.0",
+    "title": "MV Agusta - F3 800 Special Edition \"Ago\" (10759967754).jpg",
+    "srcFile": "/images/models/mv-f3.jpg"
+  },
+  "mv-brutale": {
+    "slug": "mv-brutale",
+    "src": "/images/models/mv-brutale.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MV_Agusta_Brutale_989R.jpg",
+    "author": "Snowdog",
+    "license": "Public domain",
+    "title": "MV Agusta Brutale 989R.jpg",
+    "srcFile": "/images/models/mv-brutale.jpg"
+  },
+  "mv-superveloce": {
+    "slug": "mv-superveloce",
+    "src": "/images/models/mv-superveloce.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MV_Agusta_Superveloce_800_(2019).jpg",
+    "author": "Matthb1395",
+    "license": "CC BY-SA 4.0",
+    "title": "MV Agusta Superveloce 800 (2019).jpg",
+    "srcFile": "/images/models/mv-superveloce.jpg"
+  },
+  "mv-dragster": {
+    "slug": "mv-dragster",
+    "src": "/images/models/mv-dragster.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2017_MV_Agusta_Brutale_Dragster_800_RC%2C_right_side_view.jpg",
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "title": "2017 MV Agusta Brutale Dragster 800 RC, right side view.jpg",
+    "srcFile": "/images/models/mv-dragster.jpg"
+  },
+  "mv-turismo": {
+    "slug": "mv-turismo",
+    "src": "/images/models/mv-turismo.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MV_Agusta_-_Turismo_Veloce_800_-_front_(10759838554).jpg",
+    "author": "Decio \"desmodex\"",
+    "license": "CC BY-SA 2.0",
+    "title": "MV Agusta - Turismo Veloce 800 - front (10759838554).jpg",
+    "srcFile": "/images/models/mv-turismo.jpg"
+  },
+  "mv-f4": {
+    "slug": "mv-f4",
+    "src": "/images/models/mv-f4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MV_Agusta_F4-1000_Tamburini_(2).jpg",
+    "author": "Cjp24",
+    "license": "CC BY-SA 3.0",
+    "title": "MV Agusta F4-1000 Tamburini (2).jpg",
+    "srcFile": "/images/models/mv-f4.jpg"
+  },
+  "film-easy-rider": {
+    "slug": "film-easy-rider",
+    "src": "/images/models/film-easy-rider.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ZweiRadMuseumNSU_EasyRider.JPG",
+    "author": "Joachim Köhler",
+    "license": "CC BY-SA 3.0",
+    "title": "ZweiRadMuseumNSU EasyRider.JPG",
+    "srcFile": "/images/models/film-easy-rider.jpg"
+  },
+  "film-tron": {
+    "slug": "film-tron",
+    "src": "/images/models/film-tron.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Comic-Con_2010_-_Light_cycle_at_the_Tron_Legacy_booth_(4875051432).jpg",
+    "author": "The Conmunity - Pop Culture Geek from Los Angeles, CA, USA",
+    "license": "CC BY 2.0",
+    "title": "Comic-Con 2010 - Light cycle at the Tron Legacy booth (4875051432).jpg",
+    "srcFile": "/images/models/film-tron.jpg"
+  },
+  "film-batpod": {
+    "slug": "film-batpod",
+    "src": "/images/models/film-batpod.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:BATPOD_in_The_Dark_Knight_(1).jpg",
+    "author": "Tokumeigakarinoaoshima",
+    "license": "CC BY-SA 4.0",
+    "title": "BATPOD in The Dark Knight (1).jpg",
+    "srcFile": "/images/models/film-batpod.jpg"
+  },
+  "film-akira": {
+    "slug": "film-akira",
+    "src": "/images/models/film-akira.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kaneda's_motorcycle.jpg",
+    "author": "Ishikawa Ken",
+    "license": "CC BY-SA 2.0",
+    "title": "Kaneda's motorcycle.jpg",
+    "srcFile": "/images/models/film-akira.jpg"
+  },
+  "film-ghost-rider": {
+    "slug": "film-ghost-rider",
+    "src": "/images/models/film-ghost-rider.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ghost_rider_bike.JPG",
+    "author": "This illustration was made by DaiFh . Please credit : DaiFh / Wikimedia Commons Feedback welcome on my french Wp account",
+    "license": "CC BY-SA 3.0",
+    "title": "Ghost rider bike.JPG",
+    "srcFile": "/images/models/film-ghost-rider.jpg"
+  },
+  "film-torque": {
+    "slug": "film-torque",
+    "src": "/images/models/film-torque.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Aprilia_RSV_Mille_R_2000.jpg",
+    "author": "StealthFX",
+    "license": "Public domain",
+    "title": "Aprilia RSV Mille R 2000.jpg",
+    "srcFile": "/images/models/film-torque.jpg"
+  },
+  "film-norton": {
+    "slug": "film-norton",
+    "src": "/images/models/film-norton.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_ronsaunders47_-_NORTON_ES2._500_CC_SINGLE_CYLINDER.APPROX_1960..jpg",
+    "author": "Ronald Saunders from Warrington, UK",
+    "license": "CC BY-SA 2.0",
+    "title": "Flickr - ronsaunders47 - NORTON ES2. 500 CC SINGLE CYLINDER.APPROX 1960..jpg"
+  },
+  "harley-sportster-s": {
+    "slug": "harley-sportster-s",
+    "src": "/images/models/harley-sportster-s.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Sportster_Pescara_2008_by-RaBoe.jpg",
+    "author": "Ra Boe",
+    "license": "CC BY-SA 3.0",
+    "title": "Harley-Davidson Sportster Pescara 2008 by-RaBoe.jpg"
+  },
+  "harley-nightster": {
+    "slug": "harley-nightster",
+    "src": "/images/models/harley-nightster.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Museum_May_2024_30_(2024_Nightster).jpg",
+    "author": "Michael Barera",
+    "license": "CC BY-SA 4.0",
+    "title": "Harley-Davidson Museum May 2024 30 (2024 Nightster).jpg"
+  },
+  "harley-xr1200": {
+    "slug": "harley-xr1200",
+    "src": "/images/models/harley-xr1200.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_ronsaunders47_-_HARLEY-DAVIDSON_XR1200_SPORTSTER._2010..jpg",
+    "author": "Ronald Saunders from Warrington, UK",
+    "license": "CC BY-SA 2.0",
+    "title": "Flickr - ronsaunders47 - HARLEY-DAVIDSON XR1200 SPORTSTER. 2010..jpg"
+  },
+  "indian-challenger": {
+    "slug": "indian-challenger",
+    "src": "/images/models/indian-challenger.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:2021_%E2%80%94Limited_Edition_JD%C2%AE_155_Indian%C2%AE_Challenger_Dark_Horse.webp",
+    "author": "Hannahmulligan49",
+    "license": "CC BY-SA 4.0",
+    "title": "2021 —Limited Edition JD® 155 Indian® Challenger Dark Horse.webp"
+  },
+  "indian-springfield": {
+    "slug": "indian-springfield",
+    "src": "/images/models/indian-springfield.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Indian_Springfield.jpg",
+    "author": "Photogoddle",
+    "license": "CC BY-SA 4.0",
+    "title": "Indian Springfield.jpg"
+  },
+  "triumph-speed-twin": {
+    "slug": "triumph-speed-twin",
+    "src": "/images/models/triumph-speed-twin.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Triumph_5T_Speed_Twin.JPG",
+    "author": "This photo was taken by Przemysław Jahr Autorem zdjęcia jest Przemysław Jahr Wykorzystując zdjęcie proszę podać jako autora: Przemysław Jahr / Wikimedia Commons",
+    "license": "Public domain",
+    "title": "Triumph 5T Speed Twin.JPG"
+  },
+  "triumph-thruxton-rs": {
+    "slug": "triumph-thruxton-rs",
+    "src": "/images/models/triumph-thruxton-rs.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Triumph_Thruxton_2008.JPG",
+    "author": "TR001",
+    "license": "CC BY 3.0",
+    "title": "Triumph Thruxton 2008.JPG"
+  },
+  "triumph-tiger-900": {
+    "slug": "triumph-tiger-900",
+    "src": "/images/models/triumph-tiger-900.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Triumph_Tiger_900_Rally_Pro.jpg",
+    "author": "802xr",
+    "license": "CC BY 4.0",
+    "title": "Triumph Tiger 900 Rally Pro.jpg"
+  },
+  "triumph-rocket-3": {
+    "slug": "triumph-rocket-3",
+    "src": "/images/models/triumph-rocket-3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Triumph_2300_Rocket_3_Touring.JPG",
+    "author": "Dédélembrouille",
+    "license": "CC BY 3.0",
+    "title": "Triumph 2300 Rocket 3 Touring.JPG"
+  },
+  "triumph-scrambler-1200": {
+    "slug": "triumph-scrambler-1200",
+    "src": "/images/models/triumph-scrambler-1200.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:1994_Triumph_Speed_Triple%2C_2019_Triumph_Scrambler_1200_XE_and_Triumph_TE-1_prototype.jpg",
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "title": "1994 Triumph Speed Triple, 2019 Triumph Scrambler 1200 XE and Triumph TE-1 prototype.jpg"
+  },
+  "ducati-streetfighter-v4": {
+    "slug": "ducati-streetfighter-v4",
+    "src": "/images/models/ducati-streetfighter-v4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ducati_Streetfighter_848.jpg",
+    "author": "A1AA1A",
+    "license": "CC BY-SA 4.0",
+    "title": "Ducati Streetfighter 848.jpg"
+  },
+  "ducati-multistrada-v4": {
+    "slug": "ducati-multistrada-v4",
+    "src": "/images/models/ducati-multistrada-v4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ducati_Multistrada_950s_in_Athens_rear-side-view.jpg",
+    "author": "Wikisympathisant",
+    "license": "CC BY-SA 4.0",
+    "title": "Ducati Multistrada 950s in Athens rear-side-view.jpg"
+  },
+  "ducati-scrambler": {
+    "slug": "ducati-scrambler",
+    "src": "/images/models/ducati-scrambler.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2015_Ducati_Scrambler_Icon_right.JPG",
+    "author": "Dennis Bratland",
+    "license": "CC BY-SA 4.0",
+    "title": "2015 Ducati Scrambler Icon right.JPG"
+  },
+  "ducati-supersport": {
+    "slug": "ducati-supersport",
+    "src": "/images/models/ducati-supersport.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ducati_Supersport_950_S.jpg",
+    "author": "D4NIELZ",
+    "license": "CC BY-SA 4.0",
+    "title": "Ducati Supersport 950 S.jpg"
+  },
+  "honda-cb750": {
+    "slug": "honda-cb750",
+    "src": "/images/models/honda-cb750.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Honda_CB750_in_Red%2C_front_right.jpg",
+    "author": "Evb-wiki at English Wikipedia",
+    "license": "Public domain",
+    "title": "Honda CB750 in Red, front right.jpg"
+  },
+  "honda-fireblade": {
+    "slug": "honda-fireblade",
+    "src": "/images/models/honda-fireblade.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Honda_CBR1000RR_Fireblade.jpg",
+    "author": "Rama .",
+    "license": "CC BY-SA 2.0 fr",
+    "title": "Honda CBR1000RR Fireblade.jpg"
+  },
+  "honda-gold-wing": {
+    "slug": "honda-gold-wing",
+    "src": "/images/models/honda-gold-wing.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hond_GL1800_Goldwing_in_Paris.jpg",
+    "author": "\"S de Santi\" from Madrid, SPAIN",
+    "license": "CC BY 2.0",
+    "title": "Hond GL1800 Goldwing in Paris.jpg"
+  },
+  "honda-nc750x": {
+    "slug": "honda-nc750x",
+    "src": "/images/models/honda-nc750x.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Osaka_Motor_Show_2015_(211)_-_Honda_NC750X_(EBL-RC72).JPG",
+    "author": "Tokumeigakarinoaoshima",
+    "license": "CC BY-SA 4.0",
+    "title": "Osaka Motor Show 2015 (211) - Honda NC750X (EBL-RC72).JPG"
+  },
+  "suzuki-vstrom-800": {
+    "slug": "suzuki-vstrom-800",
+    "src": "/images/models/suzuki-vstrom-800.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Suzuki_Across_and_V-Strom.jpg",
+    "author": "Stephen Hucker",
+    "license": "CC BY 2.0",
+    "title": "Suzuki Across and V-Strom.jpg"
+  },
+  "suzuki-sv650": {
+    "slug": "suzuki-sv650",
+    "src": "/images/models/suzuki-sv650.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Suzuki_SV650_1.JPG",
+    "author": "Jakub Wrutniak",
+    "license": "CC BY-SA 2.5",
+    "title": "Suzuki SV650 1.JPG"
+  },
+  "kawasaki-ninja-400": {
+    "slug": "kawasaki-ninja-400",
+    "src": "/images/models/kawasaki-ninja-400.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_400.jpg",
+    "author": "Rikita",
+    "license": "CC BY-SA 4.0",
+    "title": "Kawasaki Ninja 400.jpg"
+  },
+  "bmw-r1300gs": {
+    "slug": "bmw-r1300gs",
+    "src": "/images/models/bmw-r1300gs.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:BMW_R_1300_GS_Adventure_Triple_Black_(1).jpg",
+    "author": "Cjp24",
+    "license": "CC BY-SA 4.0",
+    "title": "BMW R 1300 GS Adventure Triple Black (1).jpg"
+  },
+  "bmw-k1600gtl": {
+    "slug": "bmw-k1600gtl",
+    "src": "/images/models/bmw-k1600gtl.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:BMW_K1600_GTL_(MSP16).jpg",
+    "author": "Jakub \"Flyz1\" Maciejewski",
+    "license": "CC BY-SA 4.0",
+    "title": "BMW K1600 GTL (MSP16).jpg"
+  },
+  "ktm-1290-super-duke": {
+    "slug": "ktm-1290-super-duke",
+    "src": "/images/models/ktm-1290-super-duke.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:KTM_990_Super_Duke.JPG",
+    "author": "This illustration was made by DaiFh . Please credit : DaiFh / Wikimedia Commons Feedback welcome on my french Wp account",
+    "license": "CC BY-SA 3.0",
+    "title": "KTM 990 Super Duke.JPG"
+  },
+  "ktm-390-adventure": {
+    "slug": "ktm-390-adventure",
+    "src": "/images/models/ktm-390-adventure.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:KTM_390_Adventure_R_2027.jpg",
+    "author": "802xr",
+    "license": "CC BY 4.0",
+    "title": "KTM 390 Adventure R 2027.jpg"
+  },
+  "ktm-890-adventure": {
+    "slug": "ktm-890-adventure",
+    "src": "/images/models/ktm-890-adventure.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:KTM_890_Adventure.jpg",
+    "author": "Siechfred",
+    "license": "CC0",
+    "title": "KTM 890 Adventure.jpg"
+  },
+  "re-meteor-350": {
+    "slug": "re-meteor-350",
+    "src": "/images/models/re-meteor-350.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Meteor_350_in_Pune.jpg",
+    "author": "Ashwin Baindur",
+    "license": "CC BY-SA 4.0",
+    "title": "Royal Enfield Meteor 350 in Pune.jpg"
+  },
+  "re-himalayan-450": {
+    "slug": "re-himalayan-450",
+    "src": "/images/models/re-himalayan-450.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_enfied_HIMALAYAN.jpg",
+    "author": "Ericxt",
+    "license": "CC BY-SA 4.0",
+    "title": "Royal enfied HIMALAYAN.jpg"
+  },
+  "re-interceptor-650": {
+    "slug": "re-interceptor-650",
+    "src": "/images/models/re-interceptor-650.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ROYAL_ENFIELD_Interceptor.jpg",
+    "author": "DEEPAN RAJA .M",
+    "license": "CC BY-SA 4.0",
+    "title": "ROYAL ENFIELD Interceptor.jpg"
+  },
+  "guzzi-v7": {
+    "slug": "guzzi-v7",
+    "src": "/images/models/guzzi-v7.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_V7_Stone_2024.jpg",
+    "author": "JINAN45",
+    "license": "CC BY-SA 4.0",
+    "title": "Moto Guzzi V7 Stone 2024.jpg"
+  },
+  "harley-low-rider-s": {
+    "slug": "harley-low-rider-s",
+    "src": "/images/models/harley-low-rider-s.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Museum_May_2024_28_(2024_Low_Rider_ST).jpg",
+    "author": "Michael Barera",
+    "license": "CC BY-SA 4.0",
+    "title": "Harley-Davidson Museum May 2024 28 (2024 Low Rider ST).jpg"
+  },
+  "kawasaki-gpz900r": {
+    "slug": "kawasaki-gpz900r",
+    "src": "/images/models/kawasaki-gpz900r.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_GPZ900R_Ninja_01.jpg",
+    "author": "Reg Mckenna",
+    "license": "CC BY 2.0",
+    "title": "Kawasaki GPZ900R Ninja 01.jpg"
+  },
+  "ktm-890-duke": {
+    "slug": "ktm-890-duke",
+    "src": "/images/models/ktm-890-duke.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:KTM_890_Duke%2C_Interboot_2020%2C_Friedrichshafen_(IB200230).jpg",
+    "author": "Matti Blume",
+    "license": "CC BY-SA 4.0",
+    "title": "KTM 890 Duke, Interboot 2020, Friedrichshafen (IB200230).jpg"
+  },
+  "ktm-rc390": {
+    "slug": "ktm-rc390",
+    "src": "/images/models/ktm-rc390.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2015_KTM_RC390_right.JPG",
+    "author": "Dennis Bratland",
+    "license": "CC BY-SA 4.0",
+    "title": "2015 KTM RC390 right.JPG"
+  }
+}
