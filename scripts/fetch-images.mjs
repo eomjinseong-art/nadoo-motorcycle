@@ -10,6 +10,11 @@ const files = [
   "data/models/part1.ts",
   "data/models/part2.ts",
   "data/models/part3.ts",
+  "data/models/part4.ts",
+  "data/models/part5.ts",
+  "data/models/part6.ts",
+  "data/models/part7.ts",
+  "data/models/part8.ts",
   "data/films.ts",
 ];
 

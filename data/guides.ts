@@ -97,4 +97,36 @@ export const GUIDES: TypeGuide[] = [
     ],
     examples: ["honda-gold-wing", "bmw-k1600gtl", "harley-street-glide", "indian-pursuit", "yamaha-tracer-9"],
   },
+  {
+    slug: "scooter",
+    nameKo: "스쿠터",
+    nameEn: "Scooter",
+    lead: "발판, 변속기를 숨긴 차체, 앞 카울. 시내와 출퇴근에서 기어 레버 없이 굴러가는 차입니다.",
+    points: [
+      "대부분 CVT라 클러치와 기어가 없습니다. 오른손은 스로틀, 왼손은 브레이크입니다.",
+      "작은 휠과 낮은 시트 때문에 정지가 쉽고, 고속과 깊은 코너는 스포츠보다 약합니다.",
+      "맥스 스쿠터(AK 550, 버그만, MP3)는 거의 작은 투어러입니다. 50–125cc와 같은 차로 보면 안 됩니다.",
+    ],
+    watch: [
+      "두 바퀴와 세 바퀴(MP3, 메트로폴리스)는 면허가 달라지는 나라가 있습니다. 한국 면허 구분을 먼저 확인하세요.",
+      "전기 스쿠터는 배터리 용량과 충전 시간을 표의 연료 자리에 적었습니다.",
+    ],
+    examples: ["vespa-gts-300", "kymco-ak550", "sym-maxsym", "piaggio-mp3", "bajaj-chetak"],
+  },
+  {
+    slug: "offroad",
+    nameKo: "오프로드",
+    nameEn: "Off-road",
+    lead: "엔듀로, 모토크로스, 트라이얼. 번호판이 있는 차와 경기만 하는 차가 다릅니다.",
+    points: [
+      "2행정 300은 가볍고 회전이 예리합니다. 4행정 350–450은 아래 토크가 더 두껍습니다.",
+      "시트고가 900mm를 넘기는 경우가 많습니다. 정지해서 발이 닿는지가 첫 조건입니다.",
+      "경기차는 등화와 번호판, 소음 기준이 공도와 다릅니다. 산길 합법 여부는 차와 장소가 같이 정합니다.",
+    ],
+    watch: [
+      "정비 주기가 로드 바이크보다 짧습니다. 2행정은 기름 혼합 또는 오일 분사 방식을 확인하세요.",
+      "슈퍼모토(701, ES 700)는 같은 엔진에 17인치 도로 휠을 얹은 차입니다.",
+    ],
+    examples: ["gasgas-ec300", "beta-xtrainer", "husqvarna-fe350", "ktm-690-enduro", "beta-evo300"],
+  },
 ];

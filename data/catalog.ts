@@ -1,4 +1,5 @@
 import { BRANDS } from "@/data/brands";
+import { COUNTRIES } from "@/data/countries";
 import { FILMS } from "@/data/films";
 import { GUIDES } from "@/data/guides";
 import { MODELS } from "@/data/models";
@@ -11,6 +12,8 @@ export const TYPE_LABEL: Record<BikeType, string> = {
   adventure: "어드벤처",
   classic: "클래식",
   touring: "투어링",
+  scooter: "스쿠터",
+  offroad: "오프로드",
 };
 
 export function typeLabel(type: BikeType) {
@@ -49,4 +52,4 @@ export function brandHero(brand: Brand) {
   return modelsByBrand(brand.slug)[0];
 }
 
-export { BRANDS, FILMS, GUIDES, MODELS, BIKE_TYPES };
+export { BRANDS, COUNTRIES, FILMS, GUIDES, MODELS, BIKE_TYPES };
