@@ -20,11 +20,18 @@ export function SpecTable({ model }: { model: Model }) {
         {ROWS.map((row) => {
           const raw = model[row.key];
           const value = raw === "" || raw === null || raw === undefined ? "공개된 제조사 수치 없음" : String(raw);
-          const shown = row.key === "cc" ? `${Number(raw).toLocaleString("ko-KR")} cc` : value;
+          const electric = model.cc === 0;
+          const shown =
+            row.key === "cc"
+              ? electric
+                ? "해당 없음 (전기)"
+                : `${Number(raw).toLocaleString("ko-KR")} cc`
+              : value;
+          const label = row.key === "fuel" && electric ? "배터리" : row.label;
           return (
             <tr key={row.key} className="border-b border-line">
               <th scope="row" className="w-28 py-2 pr-3 text-left font-medium text-muted">
-                {row.label}
+                {label}
               </th>
               <td className="py-2 text-ink">{shown}</td>
             </tr>

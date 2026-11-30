@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { BRANDS, FILMS, GUIDES, MODELS } from "@/data/catalog";
+import { BRANDS, COUNTRIES, FILMS, GUIDES, MODELS } from "@/data/catalog";
 import { SITE_URL } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -12,7 +12,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/beginner",
     "/films",
     "/cars",
+    "/countries",
     "/credits",
+    ...COUNTRIES.map((country) => `/countries/${country.slug}`),
     ...BRANDS.map((brand) => `/brands/${brand.slug}`),
     ...MODELS.map((model) => `/models/${model.slug}`),
     ...GUIDES.map((guide) => `/types/${guide.slug}`),

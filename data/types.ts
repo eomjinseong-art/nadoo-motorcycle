@@ -5,6 +5,8 @@ export const BIKE_TYPES = [
   "adventure",
   "classic",
   "touring",
+  "scooter",
+  "offroad",
 ] as const;
 
 export type BikeType = (typeof BIKE_TYPES)[number];

@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const root = path.resolve(import.meta.dirname, "..");
-const text = ["data/models/part1.ts", "data/models/part2.ts", "data/models/part3.ts", "data/films.ts", "data/brands.ts", "data/guides.ts", "app", "components", "lib"]
+const text = ["data", "app", "components", "lib"]
   .map((item) => {
     const full = path.join(root, item);
     if (fs.statSync(full).isDirectory()) {
@@ -23,14 +23,16 @@ for (const word of banned) {
   }
 }
 
-const modelText = ["part1", "part2", "part3"].map((name) => fs.readFileSync(path.join(root, `data/models/${name}.ts`), "utf8")).join("\n");
+const modelText = ["part1", "part2", "part3", "part4", "part5", "part6", "part7", "part8"].map((name) => fs.readFileSync(path.join(root, `data/models/${name}.ts`), "utf8")).join("\n");
 const slugs = [...modelText.matchAll(/slug:\s*"([^"]+)"/g)].map((match) => match[1]);
 const dupes = slugs.filter((slug, index) => slugs.indexOf(slug) !== index);
 if (dupes.length) {
   console.error("duplicate slugs", dupes);
   process.exitCode = 1;
 }
-const brands = [...fs.readFileSync(path.join(root, "data/brands.ts"), "utf8").matchAll(/slug:\s*"([^"]+)"/g)].map((match) => match[1]);
+const brands = ["data/brands.ts", "data/brands-extra.ts"].flatMap((file) =>
+  [...fs.readFileSync(path.join(root, file), "utf8").matchAll(/slug:\s*"([^"]+)"/g)].map((match) => match[1]),
+);
 const brandRefs = [...modelText.matchAll(/brand:\s*"([^"]+)"/g)].map((match) => match[1]);
 for (const brand of brandRefs) {
   if (!brands.includes(brand)) {

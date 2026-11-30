@@ -269,7 +269,7 @@ export const FILMS: Film[] = [
     year: 2004,
     scene: "사막과 열차 위를 오가는 바이크 추격. 이야기보다 기종이 많은 영화입니다.",
     imageQuery: "Aprilia RSV Mille motorcycle",
-    imageSlug: "film-torque",
+    imageSlug: "aprilia-rsv-mille",
     body: [
       "케리 포드(마틴 헨더슨)의 주 바이크는 아프릴리아 RSV 밀레로 보도됩니다. 트레이(아이스 큐브)는 트라이엄프 데이토나 955i, 셰인(모네 메이저)은 트라이엄프 TT600으로 소개됩니다.",
       "결말 쪽에 MTT Y2K가 나옵니다. 헬리콥터용 앨리슨 터빈을 올린 실제 희귀 바이크입니다. 기자와 제작 측이 300마력대와 매우 높은 속도를 말하지만, 양산 카탈로그 수치가 아니므로 최고속은 단정하지 않습니다.",
@@ -280,7 +280,8 @@ export const FILMS: Film[] = [
         nameKo: "아프릴리아 RSV 밀레",
         nameEn: "Aprilia RSV Mille",
         role: "케리 포드",
-        note: "V트윈 슈퍼스포츠. 이 사이트 브랜드 목록에는 아프릴리아 장이 없습니다.",
+        modelSlug: "aprilia-rsv-mille",
+        note: "998cc V트윈. 모델 페이지의 제원은 기본 밀레입니다.",
       },
       {
         modelSlug: "triumph-speed-triple",
@@ -297,8 +298,8 @@ export const FILMS: Film[] = [
     titleEn: "The Motorcycle Diaries",
     year: 2004,
     scene: "1952년 남아메리카. 체 게바라와 알베르토 그라나도가 ‘라 포데로사’로 떠나는 초반.",
-    imageQuery: "Norton 500 motorcycle classic",
-    imageSlug: "film-norton",
+    imageQuery: "Norton ES2 motorcycle",
+    imageSlug: "norton-es2",
     body: [
       "영화와 회고록의 바이크는 1939년 노턴 500입니다. 별명은 라 포데로사, ‘강력한 것’이라는 뜻인데, 실제 여행에서는 고장이 잦았습니다.",
       "정확한 카탈로그 세부모델은 자료마다 500cc 영국 싱글로 소개될 뿐, 현대 바이크처럼 마력표가 한 장으로 남아 있지 않습니다. 배기량 500cc, 영국 단기통, 1939년형이라는 범위만 적습니다.",
@@ -306,10 +307,11 @@ export const FILMS: Film[] = [
     ],
     bikes: [
       {
+        modelSlug: "norton-es2",
         nameKo: "노턴 500 ‘라 포데로사’",
         nameEn: "Norton 500, La Poderosa",
         role: "체 게바라와 그라나도",
-        note: "1939년 500cc. 노턴은 이 사이트의 브랜드 장에는 없습니다.",
+        note: "1939년 500cc 싱글. 모델 페이지는 가까운 로드 싱글 ES2이며, 세부모델이 ES2 하나라고 단정하지는 않습니다.",
       },
     ],
   },
@@ -323,11 +325,18 @@ export const FILMS: Film[] = [
     imageSlug: "triumph-scrambler-1200",
     body: [
       "본드의 바이크는 한 대가 아닙니다. 확인되는 것만 적습니다.",
-      "《골든아이》(1995) 초반, 본드는 카기바 W16 600을 빼앗아 비행기를 쫓습니다. 《007 네버 다이》(1997)에서는 와이린과 수갑을 찬 채 BMW R 1200 C로 헬리콥터를 넘습니다. 스턴트 팀은 일부러 무겁고 긴 크루저를 골랐다고 밝혔습니다.",
+      "《골든아이》(1995) 초반, 본드는 카기바 W16 600을 빼앗아 비행기를 쫓습니다. 모델 페이지에 그 듀얼퍼퍼스를 적어 두었습니다. 《007 네버 다이》(1997)에서는 와이린과 수갑을 찬 채 BMW R 1200 C로 헬리콥터를 넘습니다. 스턴트 팀은 일부러 무겁고 긴 크루저를 골랐다고 밝혔습니다.",
       "《스카이폴》(2012) 이스탄불 추격의 혼다는 자료가 CRF250R과 CRF250L로 갈립니다. 생김은 오프로드 경기차에 가깝고, 위키의 차량 목록은 250L로 적습니다. 여기서는 기종이 갈린다고 적습니다.",
       "《노 타임 투 다이》(2021)에서 본드가 마티라에서 빼앗아 계단을 넘는 바이크는 트라이엄프 스크램블러 1200으로 보도됩니다. 추격 쪽에는 타이거 900도 있습니다.",
     ],
     bikes: [
+      {
+        modelSlug: "cagiva-w16",
+        nameKo: "카기바 W16 600",
+        nameEn: "Cagiva W16 600",
+        role: "골든아이, 초반 추격",
+        note: "군용 스타일 듀얼퍼퍼스. 양산 마력표는 얇아 모델 페이지에서도 단정하지 않습니다.",
+      },
       {
         modelSlug: "bmw-r1200c",
         nameKo: "BMW R 1200 C",

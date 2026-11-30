@@ -35,6 +35,9 @@ export default function HomePage() {
             <Link href="/films" className="rounded-full border border-line px-4 py-2 text-sm hover:border-copper">
               영화 속 바이크
             </Link>
+            <Link href="/countries" className="rounded-full border border-line px-4 py-2 text-sm hover:border-copper">
+              나라별
+            </Link>
           </div>
         </div>
         <BikeImage slug="kawasaki-h2" alt="가와사키 닌자 H2" priority />

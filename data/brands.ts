@@ -1,6 +1,7 @@
 import type { Brand } from "@/data/types";
+import { EXTRA_BRANDS } from "@/data/brands-extra";
 
-export const BRANDS: Brand[] = [
+const CORE_BRANDS: Brand[] = [
   {
     slug: "harley-davidson",
     nameKo: "할리데이비슨",
@@ -184,3 +185,5 @@ export const BRANDS: Brand[] = [
     imageQuery: "MV Agusta F4 motorcycle",
   },
 ];
+
+export const BRANDS: Brand[] = [...CORE_BRANDS, ...EXTRA_BRANDS];

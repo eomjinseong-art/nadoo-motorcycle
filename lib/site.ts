@@ -77,6 +77,7 @@ export const CAR_SITES: CarSite[] = [
 
 export const NAV = [
   { href: "/brands", label: "브랜드" },
+  { href: "/countries", label: "나라" },
   { href: "/models", label: "모델" },
   { href: "/types", label: "종류" },
   { href: "/beginner", label: "입문" },
