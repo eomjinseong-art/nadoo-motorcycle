@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { MidAds } from "@/components/CoupangCard";
+import { YoutubeTraffic } from "@/components/YoutubeTraffic";
 import { CAR_SITES, carSiteUrl } from "@/lib/site";
 import { pageMetadata } from "@/lib/seo";
 
@@ -29,6 +30,7 @@ export default function CarsPage() {
           </li>
         ))}
       </ul>
+      <YoutubeTraffic variant="card" />
     </>
   );
 }

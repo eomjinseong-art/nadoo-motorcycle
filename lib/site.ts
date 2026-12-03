@@ -75,6 +75,50 @@ export const CAR_SITES: CarSite[] = [
   },
 ];
 
+export const YOUTUBE_TRAFFIC_TAGLINE =
+  "유튜브, 보기 전에 신호등부터 — AI가 볼만한 영상만 골라줘요";
+
+export type TrafficLight = {
+  id: string;
+  label: string;
+  href: string;
+  role: "primary" | "chip";
+};
+
+/** Own-site cross promo. This archive is vehicle-related, so the car light leads. */
+export const YOUTUBE_TRAFFIC: TrafficLight[] = [
+  {
+    id: "car",
+    label: "🚦 자동차 유튜브 신호등",
+    href: "https://nadoo-traffic-car.vercel.app",
+    role: "primary",
+  },
+  {
+    id: "ai",
+    label: "AI툴 신호등",
+    href: "https://nadoo-traffic-ai.vercel.app",
+    role: "chip",
+  },
+  {
+    id: "it",
+    label: "IT리뷰 신호등",
+    href: "https://nadoo-traffic-it.vercel.app",
+    role: "chip",
+  },
+  {
+    id: "realestate",
+    label: "부동산",
+    href: "https://nadoo-traffic-realestate.vercel.app",
+    role: "chip",
+  },
+  {
+    id: "coin",
+    label: "코인",
+    href: "https://nadoo-traffic-coin.vercel.app",
+    role: "chip",
+  },
+];
+
 export const NAV = [
   { href: "/brands", label: "브랜드" },
   { href: "/countries", label: "나라" },
