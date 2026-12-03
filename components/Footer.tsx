@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { CarStrip } from "@/components/CarStrip";
+import { YoutubeTraffic } from "@/components/YoutubeTraffic";
 import { BRAND_LINE, DISCLAIMER, HUB_URL, NAV, SITE_NAME } from "@/lib/site";
 
 export function Footer() {
@@ -32,6 +33,7 @@ export function Footer() {
             나두 허브
           </a>
         </nav>
+        <YoutubeTraffic />
       </div>
     </footer>
   );
