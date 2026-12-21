@@ -398,4 +398,28 @@ export const FILMS: Film[] = [
       },
     ],
   },
+  {
+    slug: "survivor",
+    titleKo: "서바이버",
+    titleEn: "Survivor",
+    year: 2015,
+    scene: "밀라 요보비치가 도망치며 런던 거리를 BMW R nineT로 달리는 장면.",
+    imageQuery: "BMW R nineT motorcycle",
+    imageSlug: "bmw-r-ninet",
+    body: [
+      "2015년 제임스 맥테이그 감독의 《서바이버》에서 밀라 요보비치가 타는 바이크는 BMW R nineT입니다. 영화 속 차량을 정리한 IMCDb는 2014년형 R nineT로 기록합니다.",
+      "영화는 영국과 불가리아에서 찍었고, 배경은 런던입니다. 요보비치는 런던 주재 미국 대사관에서 일하는 국무부 요원으로 나옵니다.",
+      "요보비치는 이 영화를 위해 R nineT로 오토바이 운전을 배웠습니다. 2014년 1월에는 연습하다 넘어지는 영상을 직접 올리기도 했습니다.",
+      "R nineT는 2013년에 발표된 헤리티지 로드스터로, 카울 없이 박서 트윈 엔진을 그대로 드러내는 차입니다.",
+    ],
+    bikes: [
+      {
+        modelSlug: "bmw-r-ninet",
+        nameKo: "BMW R nineT",
+        nameEn: "BMW R nineT",
+        role: "밀라 요보비치",
+        note: "2014년형. 1170cc 박서 트윈 로드스터입니다.",
+      },
+    ],
+  },
 ];
